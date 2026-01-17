@@ -1,0 +1,34 @@
+C:\Myfiles\ts2\visual-basic\Project Neonate (Ala Allah)\Project Neonate (Ala Allah)\bin\Debug\Project Neonate (Ala Allah).exe.config
+C:\Myfiles\ts2\visual-basic\Project Neonate (Ala Allah)\Project Neonate (Ala Allah)\bin\Debug\Project Neonate (Ala Allah).exe
+C:\Myfiles\ts2\visual-basic\Project Neonate (Ala Allah)\Project Neonate (Ala Allah)\bin\Debug\Project Neonate (Ala Allah).pdb
+C:\Myfiles\ts2\visual-basic\Project Neonate (Ala Allah)\Project Neonate (Ala Allah)\bin\Debug\Project Neonate (Ala Allah).xml
+C:\Myfiles\ts2\visual-basic\Project Neonate (Ala Allah)\Project Neonate (Ala Allah)\obj\Debug\Project Neonate (Ala Allah).vbproj.AssemblyReference.cache
+C:\Myfiles\ts2\visual-basic\Project Neonate (Ala Allah)\Project Neonate (Ala Allah)\obj\Debug\Project_Neonate__Ala_Allah_.Main.resources
+C:\Myfiles\ts2\visual-basic\Project Neonate (Ala Allah)\Project Neonate (Ala Allah)\obj\Debug\Project_Neonate__Ala_Allah_.Resources.resources
+C:\Myfiles\ts2\visual-basic\Project Neonate (Ala Allah)\Project Neonate (Ala Allah)\obj\Debug\Project Neonate (Ala Allah).vbproj.GenerateResource.cache
+C:\Myfiles\ts2\visual-basic\Project Neonate (Ala Allah)\Project Neonate (Ala Allah)\obj\Debug\Project Neonate (Ala Allah).vbproj.CoreCompileInputs.cache
+C:\Myfiles\ts2\visual-basic\Project Neonate (Ala Allah)\Project Neonate (Ala Allah)\obj\Debug\Project Neonate (Ala Allah).exe
+C:\Myfiles\ts2\visual-basic\Project Neonate (Ala Allah)\Project Neonate (Ala Allah)\obj\Debug\Project Neonate (Ala Allah).xml
+C:\Myfiles\ts2\visual-basic\Project Neonate (Ala Allah)\Project Neonate (Ala Allah)\obj\Debug\Project Neonate (Ala Allah).pdb
+C:\Myfiles\ts2\visual-basic\Project Neonate (Ala Allah)\Project Neonate (Ala Allah)\obj\Debug\Project_Neonate__Ala_Allah_.Movement.resources
+C:\Myfiles\ts2\visual-basic\Project Neonate (Ala Allah)\Project Neonate (Ala Allah)\obj\Debug\Project_Neonate__Ala_Allah_.Permanent.resources
+C:\Myfiles\ts2\visual-basic\Project Neonate (Ala Allah)\Project Neonate (Ala Allah)\obj\Debug\Project_Neonate__Ala_Allah_.Nouveau_Ne.resources
+C:\Myfiles\ts2\visual-basic\Project Neonate (Ala Allah)\Project Neonate (Ala Allah)\obj\Debug\Project_Neonate__Ala_Allah_.Infirmiere.resources
+C:\Users\user\Desktop\neonate\project-neonate\Project Neonate (Ala Allah)\obj\Debug\Project Neonate (Ala Allah).vbproj.AssemblyReference.cache
+C:\Users\user\Desktop\neonate\project-neonate\Project Neonate (Ala Allah)\obj\Debug\Project_Neonate__Ala_Allah_.Main.resources
+C:\Users\user\Desktop\neonate\project-neonate\Project Neonate (Ala Allah)\obj\Debug\Project_Neonate__Ala_Allah_.Infirmiere.resources
+C:\Users\user\Desktop\neonate\project-neonate\Project Neonate (Ala Allah)\obj\Debug\Project_Neonate__Ala_Allah_.Movement.resources
+C:\Users\user\Desktop\neonate\project-neonate\Project Neonate (Ala Allah)\obj\Debug\Project_Neonate__Ala_Allah_.Resources.resources
+C:\Users\user\Desktop\neonate\project-neonate\Project Neonate (Ala Allah)\obj\Debug\Project_Neonate__Ala_Allah_.Nouveau_Ne.resources
+C:\Users\user\Desktop\neonate\project-neonate\Project Neonate (Ala Allah)\obj\Debug\Project_Neonate__Ala_Allah_.Permanent.resources
+C:\Users\user\Desktop\neonate\project-neonate\Project Neonate (Ala Allah)\obj\Debug\Project Neonate (Ala Allah).vbproj.GenerateResource.cache
+C:\Users\user\Desktop\neonate\project-neonate\Project Neonate (Ala Allah)\obj\Debug\Project Neonate (Ala Allah).vbproj.CoreCompileInputs.cache
+C:\Users\user\Desktop\neonate\project-neonate\Project Neonate (Ala Allah)\obj\Debug\Project Neonate (Ala Allah).exe
+C:\Users\user\Desktop\neonate\project-neonate\Project Neonate (Ala Allah)\obj\Debug\Project Neonate (Ala Allah).xml
+C:\Users\user\Desktop\neonate\project-neonate\Project Neonate (Ala Allah)\obj\Debug\Project Neonate (Ala Allah).pdb
+C:\Users\user\Desktop\neonate\project-neonate\Project Neonate (Ala Allah)\bin\Debug\Project Neonate (Ala Allah).exe.config
+C:\Users\user\Desktop\neonate\project-neonate\Project Neonate (Ala Allah)\bin\Debug\Project Neonate (Ala Allah).exe
+C:\Users\user\Desktop\neonate\project-neonate\Project Neonate (Ala Allah)\bin\Debug\Project Neonate (Ala Allah).pdb
+C:\Users\user\Desktop\neonate\project-neonate\Project Neonate (Ala Allah)\bin\Debug\Project Neonate (Ala Allah).xml
+C:\Users\user\Desktop\neonate\project-neonate\Project Neonate (Ala Allah)\obj\Debug\Project_Neonate__Ala_Allah_.Medecin.resources
+C:\Users\user\Desktop\neonate\project-neonate\Project Neonate (Ala Allah)\obj\Debug\Project_Neonate__Ala_Allah_.LigneTraitement.resources
